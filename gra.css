@@ -1,0 +1,107 @@
+#snake
+{
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    box-sizing: border-box;
+    background-image: url("obrazki/czescisnake/kadlobek/glowagorasama.png");
+}
+
+.snakeBody{
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    box-sizing: border-box;
+}
+
+#board
+{
+    width: 800px;
+    height: 800px;
+    background-color: yellow;
+    margin: 0 auto;
+    position: relative;
+    z-index:100;
+    background-image: url("OBRAZKI/podlogacala.png");
+}
+
+body
+{
+    background-color: rgb(27, 26, 26);
+}
+
+#apple
+{
+    position: absolute;
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    left: 400px;
+    position: absolute;
+    box-sizing: border-box;
+    background-image: url("OBRAZKI/jagoda.png");
+}
+
+#przycisk
+{
+    text-align: center;
+    width: 200px;
+    height: 100px;
+    background-color: crimson;
+    color: goldenrod;
+    font-size: 50px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    top: 500px;
+    position:relative;
+}
+
+    #calosc
+{
+    position: relative;
+    font-size: 40px;
+    color: rgb(255, 0, 0);
+    font-family:Impact;
+
+    left: 15px
+} 
+
+#es
+{
+    position: relative;
+    font-size: 40px;
+    color: rgb(255, 0, 0);
+    font-family:Impact;
+
+    left: 15px
+}
+
+#czas
+{
+    position: relative;
+    font-size: 40px;
+    color: rgb(255, 0, 0);
+    font-family:Impact;
+
+    left: 15px;
+}
+
+#cialo
+{
+    position: relative;
+    left: 50px;
+    bottom: 760px;
+    background-color: rgb(255, 153, 0);
+    width: 350px;
+    height: 150px;
+
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    z-index:1;
+}
