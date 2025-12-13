@@ -2,9 +2,6 @@
 
 Interaktywna gra "Wąż" działająca w przeglądarce, oparta na manipulacji drzewem DOM i dynamicznym renderowaniu tekstur. Projekt jest ewolucją klasycznej gry, dodającą zaawansowaną logikę wizualną (zakręty, głowa, ogon) zamiast prostych kwadratów.
 
-## 🔗 Demo
-*(Tutaj wkleisz link do GitHub Pages, np. https://twoj-login.github.io/snake-js)*
-
 ## 🛠 Technologie
 * **Frontend:** HTML5, CSS3
 * **Logic:** JavaScript (ES6+)
